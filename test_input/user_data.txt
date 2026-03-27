@@ -1,0 +1,4 @@
+User data file
+Username: testuser
+Password: secret123
+Email: test@example.com
